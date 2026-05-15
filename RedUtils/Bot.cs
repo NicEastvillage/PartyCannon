@@ -28,6 +28,7 @@ namespace RedUtils
 				return teammates;
 			} 
 		}
+		
 		/// <summary>A list of all of the cars on your team (not including yourself, and NOT including ones that are respawning)</summary>
 		public List<Car> LivingTeammates
 		{
