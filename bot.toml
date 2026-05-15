@@ -7,7 +7,7 @@ run_command = ".\\Bot\\bin\\Release\\net8.0\\Bot.exe"
 # run_command_linux = "dotnet run --project ./Bot -c \"Release\""
 
 [details]
-description = "RedUtils Bot Named After A Grindcore Band!"
+description = "RedUtils Bot Named After A Grindcore Band! This bot's code was temporarily lost and had to be recovered via decompilation."
 fun_fact = "V@ Stands for Version 2"
 source_link = "https://github.com/ItsCodeRed/RedUtilsV5"
 developer = "CrabbyCrab101"
